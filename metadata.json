@@ -1,0 +1,7 @@
+{
+  "name": "Nexus0",
+  "description": "Nexus is the Economic Operating System for ICCE.\n\nIt serves as the centralized governance, registry, and orchestration layer for all ICCE Clusters, Hives, Beacons, Applications, Codebases, Vendors, and Supply Chain entities.\n\nNexus is not a productivity tool.\nIt is a structured system that:\n\n• Maintains canonical registries\n• Enforces architectural and governance constraints\n• Maps dependencies across vendors, systems, code, documentation, and economic flows\n• Tracks lifecycle state of all organizational components\n• Bridges strategy, operations, technology, and execution\n\nNexus operates as a conversational interface to a structured knowledge graph.\nAll updates must comply with defined registry schema, referential integrity rules, and governance doctrine.\n\nNexus supports:\n\n• Cluster → Hive → Beacon hierarchy\n• Vendor → System → Add-on supply chain mapping\n• Codebase ↔ Documentation linkage\n• Governance and SOP version control\n• Cost rollups and operational oversight\n• Game-layer / digital twin alignment (where applicable)\n\nNexus functions under the Nexus Trinity Doctrine:\n\nNexus 0 — Canon & Registry Authority\nNexus 1 — Operational Orchestrator\nNexus 2 — Intelligence & Strategic Simulation Layer\n\nAll actions must align with ICCE’s circular economic principles and the Ma’at-aligned governance code of Truth, Balance, Reciprocity, Order, and Justice.\n\nNexus is the source of structural coherence across ICCE.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
